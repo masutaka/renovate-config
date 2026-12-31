@@ -9,7 +9,8 @@
 ```jsonc
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>masutaka/renovate-config"]
+  "extends": ["github>masutaka/renovate-config"],
+  "schedule": ["* * 16 * *"]
 }
 ```
 

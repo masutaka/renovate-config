@@ -1,9 +1,8 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "@masutaka のリポジトリで共通の設定。毎月 16 日は、いつでも PR が作られる",
+  "description": "@masutaka のリポジトリで共通の設定",
   "extends": ["config:recommended"],
   "timezone": "Asia/Tokyo",
-  "schedule": ["* * 16 * *"],
   "minimumReleaseAge": "7 days",
   "prHourlyLimit": 0,
   "prConcurrentLimit": 0,
